@@ -1314,3 +1314,254 @@ html[data-theme="dark"] .design-product-card, html[data-theme="dark"] .design-in
 @media (max-width:390px) {
  .product-detail-page .detail-addon-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
 }
+
+/* Semantic color roles for readable form and product-detail states in both themes. */
+:root {
+  --surface-card: #ffffff;
+  --surface-inset: #f4f4f4;
+  --field-bg: #ffffff;
+  --field-border: #dedede;
+  --choice-selected-bg: #ffffff;
+  --choice-selected-ink: #171717;
+  --choice-selected-muted: #595959;
+  --accent-text: #a33e00;
+  --action-bg: #b84a00;
+  --action-hover: #a33e00;
+  --action-ink: #ffffff;
+  --focus-ring: #2563eb;
+}
+html[data-theme="dark"] {
+  --surface-card: #2d2b29;
+  --surface-inset: #393532;
+  --field-bg: #242220;
+  --field-border: #625e59;
+  --choice-selected-bg: #f4ede6;
+  --choice-selected-ink: #171717;
+  --choice-selected-muted: #59534e;
+  --accent-text: #ffb47c;
+  --action-bg: #b84a00;
+  --action-hover: #a33e00;
+  --action-ink: #ffffff;
+  --focus-ring: #ffb47c;
+}
+
+.primary-button,
+.cart-button,
+.auth-submit,
+.category-chip.is-selected,
+.product-badge-orange,
+.offer-note-mark,
+.company-button,
+.detail-addon input:checked ~ .detail-addon-plus {
+  background-color: var(--action-bg);
+  color: var(--action-ink);
+}
+.primary-button:hover,
+.cart-button:hover,
+.auth-submit:hover,
+.company-button:hover,
+.add-button:hover {
+  background-color: var(--action-hover);
+  color: var(--action-ink);
+}
+.design-page .primary-button,
+.home-design .primary-button,
+.checkout-page .primary-button {
+  background-color: var(--action-bg);
+  color: var(--action-ink);
+}
+.text-link,
+.secondary-link,
+.design-combo-copy a,
+.checkout-legal-links a,
+.detail-back-link:hover,
+.product-title-link:hover,
+.consent-panel a,
+.privacy-short-note a {
+  color: var(--accent-text);
+}
+.category-chip.is-selected,
+.product-badge-orange { background-color: var(--action-bg); }
+.add-button b {
+  background-color: var(--action-bg);
+  color: var(--action-ink);
+}
+html[data-theme="dark"] :focus-visible {
+  outline-color: var(--focus-ring);
+}
+
+.checkout-page .checkout-form,
+.checkout-page .checkout-summary,
+.checkout-page .checkout-section,
+.product-detail-content,
+.product-detail-page .detail-choice-group {
+  color: var(--ink);
+}
+.form-field,
+.payment-options label,
+.consent-checkbox,
+.product-detail-description,
+.detail-choice > span {
+  color: var(--ink);
+}
+.form-field input,
+.form-field textarea,
+.checkout-page .form-field input,
+.checkout-page .form-field textarea,
+.detail-select,
+.detail-select option,
+.auth-input {
+  border-color: var(--field-border);
+  background-color: var(--field-bg);
+  color: var(--ink);
+}
+.form-field input::placeholder,
+.form-field textarea::placeholder,
+.detail-addon > strong {
+  color: var(--muted);
+  opacity: 1;
+}
+.receive-option.is-selected,
+.receive-option:has(input:checked) {
+  background-color: var(--choice-selected-bg);
+  color: var(--choice-selected-ink);
+}
+.receive-option:has(input:checked) small {
+  color: var(--choice-selected-muted);
+}
+.payment-options label,
+.checkout-page .payment-options label {
+  background-color: var(--surface-card);
+  color: var(--ink);
+}
+.payment-options label:has(input:checked),
+.checkout-page .payment-options label:has(input:checked) {
+  background-color: var(--orange-soft);
+  color: var(--ink);
+}
+.detail-choice-grid {
+  background-color: var(--surface-inset);
+}
+.detail-choice > span {
+  color: var(--ink);
+}
+.detail-choice input:checked + span {
+  background-color: var(--choice-selected-bg);
+  color: var(--choice-selected-ink);
+}
+.detail-select {
+  color-scheme: light;
+}
+html[data-theme="dark"] .detail-select {
+  color-scheme: dark;
+}
+.detail-select option {
+  background-color: var(--field-bg);
+  color: var(--ink);
+}
+.detail-addon:focus-within .detail-addon-image,
+.detail-choice input:focus-visible + span,
+.detail-select:focus-visible,
+.receive-option:focus-within,
+.form-field input:focus-visible,
+.form-field textarea:focus-visible {
+  outline-color: var(--focus-ring);
+}
+.detail-add-button,
+.checkout-submit,
+.checkout-summary .checkout-submit,
+.checkout-summary button[type="submit"] {
+  background-color: var(--action-bg);
+  color: var(--action-ink);
+}
+.detail-add-button:hover,
+.checkout-submit:hover:not(:disabled) {
+  background-color: var(--action-hover);
+  color: var(--action-ink);
+}
+.checkout-submit:disabled {
+  background-color: #666666;
+  color: #ffffff;
+  opacity: 1;
+}
+.detail-addon-plus {
+  background-color: var(--choice-selected-bg);
+  color: var(--accent-text);
+}
+.detail-addon input:checked ~ .detail-addon-plus {
+  background-color: var(--action-bg);
+  color: var(--action-ink);
+}
+.checkout-page .checkout-legal-links a,
+.cart-site .checkout-legal-links a {
+  color: var(--accent-text);
+}
+html[data-theme="dark"] .cart-site .cart-product-row,
+html[data-theme="dark"] .cart-site .cart-summary,
+html[data-theme="dark"] .cart-site .cart-bottom-note,
+html[data-theme="dark"] .cart-site .cart-screen-empty {
+  border-color: var(--line);
+  background-color: var(--surface-card);
+  color: var(--ink);
+  box-shadow: none;
+}
+html[data-theme="dark"] .cart-site .panel-heading > a,
+html[data-theme="dark"] .cart-site .quantity-controls,
+html[data-theme="dark"] .cart-site .quantity-controls button,
+html[data-theme="dark"] .cart-site .cart-clear {
+  border-color: var(--line);
+  background-color: var(--surface-inset);
+  color: var(--ink);
+}
+html[data-theme="dark"] .cart-site .cart-bottom-note p,
+html[data-theme="dark"] .cart-site .summary-line,
+html[data-theme="dark"] .cart-site .summary-line strong,
+html[data-theme="dark"] .cart-site .cart-product-details strong,
+html[data-theme="dark"] .cart-site .cart-product-total {
+  color: var(--ink);
+}
+html[data-theme="dark"] .cart-site .cart-product-details > span,
+html[data-theme="dark"] .cart-site .cart-product-remove,
+html[data-theme="dark"] .cart-site .panel-heading > div > span,
+html[data-theme="dark"] .cart-site .summary-delivery > span:last-child,
+html[data-theme="dark"] .cart-site .summary-line small {
+  color: var(--muted);
+}
+.checkout-summary .summary-line,
+.checkout-summary .summary-delivery > span:last-child {
+  color: var(--muted);
+}
+.checkout-page .consent-checkbox input {
+  accent-color: var(--action-bg);
+}
+.design-cart-link,
+.design-header .brand-mark {
+  background-color: var(--action-bg);
+  color: var(--action-ink);
+}
+.design-cart-link .cart-count,
+.cart-button .cart-count {
+  color: var(--accent-text);
+}
+.theme-switch button {
+  background-color: var(--surface-inset);
+  color: var(--muted);
+}
+.theme-switch button[aria-pressed="true"] {
+  background-color: var(--choice-selected-bg);
+  color: var(--choice-selected-ink);
+}
+html:not([data-theme="dark"]) .checkout-page .form-field > span,
+html:not([data-theme="dark"]) .checkout-summary .summary-line,
+html:not([data-theme="dark"]) .detail-addon > strong {
+  color: #606060;
+}
+html[data-theme="dark"] .checkout-page .form-field > span,
+html[data-theme="dark"] .checkout-summary .summary-line,
+html[data-theme="dark"] .detail-addon > strong {
+  color: var(--muted);
+}
+html:not([data-theme="dark"]) .checkout-summary .summary-line > span,
+html:not([data-theme="dark"]) .checkout-summary .summary-delivery > span:last-child {
+  color: #606060;
+}
