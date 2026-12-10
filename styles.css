@@ -1294,3 +1294,23 @@ html[data-theme="dark"] .design-product-card, html[data-theme="dark"] .design-in
  .theme-switch { right:250px; }
 }
 @media (max-width:680px) { .theme-switch { right:0; transform:scale(.82); transform-origin:right center; } }
+
+/* Keep the mobile header controls on separate rows from the category scroller. */
+@media (max-width:900px) {
+ .design-header .design-location { display:none; }
+ .design-categories { bottom:25px; }
+ .product-detail-page .detail-addon-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+ .product-detail-page .detail-addon-plus { position:absolute; }
+}
+@media (max-width:680px) {
+ .site-header.design-header { height:172px; }
+ .design-header-inner { height:162px; }
+ .design-categories { bottom:8px; }
+}
+
+/* Add-on prices must start on their own line after the name. */
+.product-detail-page .detail-addon-name,
+.product-detail-page .detail-addon>strong { display:block; }
+@media (max-width:390px) {
+ .product-detail-page .detail-addon-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
