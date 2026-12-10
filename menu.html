@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Пиццы, комбо и закуски «Корки» в Вологде.">
+  <title>Меню — Корка</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=20261209-responsive">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="Корка — на главную"><span class="brand-mark" aria-hidden="true">К</span><span class="brand-name">корка</span></a>
+      <a class="city-link" href="delivery.html#order" aria-label="Город доставки: Вологда"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 10.1c0 5-7 11-7 11s-7-6-7-11a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.3"/></svg><span>Вологда</span></a>
+      <nav class="main-nav" aria-label="Разделы сайта"><a href="menu.html" aria-current="page">Меню</a><a href="offers.html">Акции</a><a href="delivery.html">Доставка</a><a href="about.html">О нас</a></nav>
+      <button class="cart-button" type="button" aria-haspopup="dialog" aria-controls="cart-dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2 11.2a2 2 0 0 0 2 1.7h8.4a2 2 0 0 0 1.9-1.5L21 8H6"/><circle cx="9.5" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg><span class="cart-label">Корзина</span><span class="cart-count" aria-label="Товаров в корзине">0</span><span class="cart-total">0 ₽</span></button>
+    </div>
+  </header>
+
+  <main id="top" class="page-shell subpage">
+    <nav class="breadcrumbs" aria-label="Хлебные крошки"><a href="index.html">Главная</a><span aria-hidden="true">/</span><span aria-current="page">Меню</span></nav>
+    <header class="subpage-intro menu-intro">
+      <div><p class="subpage-kicker">Из печи после заказа</p><h1>Выбирай, что<br>соберём на стол</h1><p class="subpage-lede">Пиццы на тонком тесте, готовые комбо и закуски для компании.</p></div>
+      <div class="subpage-art menu-art" role="img" aria-label="Свежая пицца из печи"><span class="subpage-art-note">Вологда · Корка</span></div>
+    </header>
+
+    <section class="menu-section full-menu" id="menu" aria-label="Каталог меню">
+      <nav class="category-nav" aria-label="Категории меню">
+        <a class="category-chip is-selected" href="#pizzas" aria-current="location">Пиццы</a>
+        <a class="category-chip" href="#combos">Комбо</a>
+        <a class="category-chip" href="#snacks">Закуски</a>
+      </nav>
+
+      <section class="catalog-group" id="pizzas" aria-labelledby="pizzas-title">
+        <div class="catalog-heading"><h2 id="pizzas-title">Пиццы</h2><span class="catalog-count">5 вкусов</span></div>
+        <div class="product-grid">
+          <article class="product-card"><a class="product-image pizza-one product-detail-image" href="product.html?item=margarita" aria-label="Пицца Маргарита"></a><div class="product-info"><h3><a class="product-title-link" href="product.html?item=margarita">Маргарита</a></h3><p>Томаты, моцарелла, базилик</p><button class="add-button product-add" type="button" aria-label="Добавить Маргариту в корзину" data-name="Маргарита" data-price="490" data-price-label="от 490 ₽"><span>от 490 ₽</span><b aria-hidden="true">+</b></button></div></article>
+          <article class="product-card"><a class="product-image pizza-two product-detail-image" href="product.html?item=pepperoni" aria-label="Пицца Пепперони"><span class="product-badge product-badge-orange">Хит</span></a><div class="product-info"><h3><a class="product-title-link" href="product.html?item=pepperoni">Пепперони</a></h3><p>Пикантная колбаска, моцарелла</p><button class="add-button product-add" type="button" aria-label="Добавить Пепперони в корзину" data-name="Пепперони" data-price="620" data-price-label="от 620 ₽"><span>от 620 ₽</span><b aria-hidden="true">+</b></button></div></article>
+          <article class="product-card"><a class="product-image pizza-three product-detail-image" href="product.html?item=pear-gorgonzola" aria-label="Пицца с грушей и горгонзолой"><span class="product-badge product-badge-orange">Новинка</span></a><div class="product-info"><h3><a class="product-title-link" href="product.html?item=pear-gorgonzola">Груша и горгонзола</a></h3><p>Сливочный соус, груша, мёд</p><button class="add-button product-add" type="button" aria-label="Добавить пиццу Груша и горгонзола в корзину" data-name="Груша и горгонзола" data-price="690" data-price-label="от 690 ₽"><span>от 690 ₽</span><b aria-hidden="true">+</b></button></div></article>
+          <article class="product-card"><a class="product-image pizza-four product-detail-image" href="product.html?item=four-cheese" aria-label="Пицца Четыре сыра"><span class="product-badge">Нежная</span></a><div class="product-info"><h3><a class="product-title-link" href="product.html?item=four-cheese">Четыре сыра</a></h3><p>Моцарелла, чеддер, дорблю</p><button class="add-button product-add" type="button" aria-label="Добавить пиццу Четыре сыра в корзину" data-name="Четыре сыра" data-price="670" data-price-label="от 670 ₽"><span>от 670 ₽</span><b aria-hidden="true">+</b></button></div></article>
+          <article class="product-card"><a class="product-image pizza-five product-detail-image" href="product.html?item=chicken-bbq" aria-label="Пицца Цыплёнок барбекю"><span class="product-badge product-badge-orange">Хит</span></a><div class="product-info"><h3><a class="product-title-link" href="product.html?item=chicken-bbq">Цыплёнок барбекю</a></h3><p>Курица, соус барбекю, моцарелла</p><button class="add-button product-add" type="button" aria-label="Добавить пиццу Цыплёнок барбекю в корзину" data-name="Цыплёнок барбекю" data-price="650" data-price-label="от 650 ₽"><span>от 650 ₽</span><b aria-hidden="true">+</b></button></div></article>
+        </div>
+      </section>
+
+      <section class="catalog-group" id="combos" aria-labelledby="combos-title">
+        <div class="catalog-heading"><h2 id="combos-title">Комбо</h2><span class="catalog-count">2 набора</span></div>
+        <div class="product-grid">
+          <article class="product-card"><a class="product-image combo-one product-detail-image" href="product.html?item=evening-duo" aria-label="Комбо Вечер вдвоём"></a><div class="product-info"><h3><a class="product-title-link" href="product.html?item=evening-duo">Вечер вдвоём</a></h3><p>Две пиццы на выбор</p><button class="add-button product-add" type="button" aria-label="Добавить комбо Вечер вдвоём в корзину" data-name="Вечер вдвоём" data-price="1290" data-price-label="от 1 290 ₽"><span>от 1 290 ₽</span><b aria-hidden="true">+</b></button></div></article>
+          <article class="product-card"><a class="product-image combo-two product-detail-image" href="product.html?item=big-table" aria-label="Комбо Большой стол"></a><div class="product-info"><h3><a class="product-title-link" href="product.html?item=big-table">Большой стол</a></h3><p>Три пиццы для компании</p><button class="add-button product-add" type="button" aria-label="Добавить комбо Большой стол в корзину" data-name="Большой стол" data-price="1890" data-price-label="от 1 890 ₽"><span>от 1 890 ₽</span><b aria-hidden="true">+</b></button></div></article>
+        </div>
+      </section>
+
+      <section class="catalog-group" id="snacks" aria-labelledby="snacks-title">
+        <div class="catalog-heading"><h2 id="snacks-title">К пицце</h2><span class="catalog-count">2 закуски</span></div>
+        <div class="product-grid">
+          <article class="product-card"><a class="product-image snack-one product-detail-image" href="product.html?item=wings" aria-label="Куриные крылышки"></a><div class="product-info"><h3><a class="product-title-link" href="product.html?item=wings">Куриные крылышки</a></h3><p>Запечённые, с пряным соусом</p><button class="add-button product-add" type="button" aria-label="Добавить куриные крылышки в корзину" data-name="Куриные крылышки" data-price="390" data-price-label="390 ₽"><span>390 ₽</span><b aria-hidden="true">+</b></button></div></article>
+          <article class="product-card"><a class="product-image snack-two product-detail-image" href="product.html?item=garlic-bread" aria-label="Чесночный хлеб"></a><div class="product-info"><h3><a class="product-title-link" href="product.html?item=garlic-bread">Чесночный хлеб</a></h3><p>С травами и оливковым маслом</p><button class="add-button product-add" type="button" aria-label="Добавить чесночный хлеб в корзину" data-name="Чесночный хлеб" data-price="240" data-price-label="240 ₽"><span>240 ₽</span><b aria-hidden="true">+</b></button></div></article>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="brand" href="index.html" aria-label="Корка — на главную"><span class="brand-mark" aria-hidden="true">К</span><span class="brand-name">корка</span></a><span>Пиццерия в Вологде</span><nav aria-label="Ссылки в подвале"><a href="menu.html">Меню</a><a href="offers.html">Акции</a><a href="delivery.html">Доставка</a><a href="about.html">О нас</a><a href="contacts.html">Контакты</a></nav></footer>
+
+  <dialog class="cart-dialog" id="cart-dialog" aria-labelledby="cart-title"><div class="dialog-header"><h2 id="cart-title">Корзина</h2><button class="dialog-close" type="button" aria-label="Закрыть корзину">×</button></div><p class="cart-empty">Пока пусто. Добавь пиццу из меню.</p><ul class="cart-items" aria-live="polite"></ul><div class="dialog-footer"><span>Итого</span><strong class="dialog-total">0 ₽</strong></div><a class="primary-button cart-continue" href="cart.html">Открыть корзину</a></dialog>
+  <p class="sr-only" id="cart-status" aria-live="polite"></p>
+  <script src="script.js"></script>
+</body>
+</html>

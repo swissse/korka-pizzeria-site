@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Выбери пиццу, размер, тесто и добавки в «Корке».">
+  <title>Пепперони — Корка</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=20261209-responsive">
+</head>
+<body>
+  <header class="site-header"><div class="header-inner">
+    <a class="brand" href="index.html" aria-label="Корка — на главную"><span class="brand-mark" aria-hidden="true">К</span><span class="brand-name">корка</span></a>
+    <a class="city-link" href="delivery.html#order" aria-label="Город доставки: Вологда"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 10.1c0 5-7 11-7 11s-7-6-7-11a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.3"/></svg><span>Вологда</span></a>
+    <nav class="main-nav" aria-label="Разделы сайта"><a href="menu.html" aria-current="page">Меню</a><a href="offers.html">Акции</a><a href="delivery.html">Доставка</a><a href="about.html">О нас</a></nav>
+    <button class="cart-button" type="button" aria-haspopup="dialog" aria-controls="cart-dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2 11.2a2 2 0 0 0 2 1.7h8.4a2 2 0 0 0 1.9-1.5L21 8H6"/><circle cx="9.5" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg><span class="cart-label">Корзина</span><span class="cart-count" aria-label="Товаров в корзине">0</span><span class="cart-total">0 ₽</span></button>
+  </div></header>
+
+  <main class="page-shell subpage product-detail-page">
+    <a class="detail-back-link" href="menu.html#pizzas"><span aria-hidden="true">←</span> Все пиццы</a>
+    <div class="product-detail-layout">
+      <div class="product-detail-photo" role="img" aria-label="Пицца Пепперони с пикантной колбаской и моцареллой"></div>
+
+      <section class="product-detail-content" aria-labelledby="product-title">
+        <h1 id="product-title">Пепперони</h1>
+        <p class="detail-meta" id="detail-size-note">30 см, традиционное тесто, 550 г</p>
+        <p class="product-detail-description">Пикантная пепперони, увеличенная порция моцареллы, фирменный томатный соус</p>
+
+        <form id="product-detail-form">
+          <div id="pizza-detail-options">
+          <fieldset class="detail-choice-group">
+            <legend>Размер</legend>
+            <div class="detail-choice-grid detail-size-grid">
+              <label class="detail-choice"><input type="radio" name="pizza-size" value="20"><span>20 см</span></label>
+              <label class="detail-choice"><input type="radio" name="pizza-size" value="25"><span>25 см</span></label>
+              <label class="detail-choice"><input type="radio" name="pizza-size" value="30" checked><span>30 см</span></label>
+              <label class="detail-choice"><input type="radio" name="pizza-size" value="35"><span>35 см</span></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="detail-choice-group detail-dough-group">
+            <legend>Тесто</legend>
+            <div class="detail-choice-grid detail-dough-grid">
+              <label class="detail-choice"><input type="radio" name="pizza-dough" value="Традиционное" checked><span>Традиционное</span></label>
+              <label class="detail-choice"><input type="radio" name="pizza-dough" value="Тонкое"><span>Тонкое</span></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="detail-choice-group detail-addons-group">
+            <legend>Добавить по вкусу</legend>
+            <div class="detail-addon-grid" id="pizza-addon-options"></div>
+          </fieldset>
+          </div>
+          <div id="extra-detail-options"></div>
+        </form>
+
+        <button class="primary-button detail-add-button" id="product-detail-add" type="button"><span>В корзину за 620 ₽</span></button>
+        <span class="sr-only" id="detail-price" aria-live="polite">620 ₽</span>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer"><a class="brand" href="index.html" aria-label="Корка — на главную"><span class="brand-mark" aria-hidden="true">К</span><span class="brand-name">корка</span></a><span>Пиццерия в Вологде</span><nav aria-label="Ссылки в подвале"><a href="menu.html">Меню</a><a href="offers.html">Акции</a><a href="delivery.html">Доставка</a><a href="about.html">О нас</a><a href="contacts.html">Контакты</a></nav></footer>
+  <dialog class="cart-dialog" id="cart-dialog" aria-labelledby="dialog-cart-title"><div class="dialog-header"><h2 id="dialog-cart-title">Корзина</h2><button class="dialog-close" type="button" aria-label="Закрыть корзину">×</button></div><p class="cart-empty">Пока пусто. Добавь пиццу из меню.</p><ul class="cart-items" aria-live="polite"></ul><div class="dialog-footer"><span>Итого за товары</span><strong class="dialog-total">0 ₽</strong></div><a class="primary-button cart-continue" href="cart.html">Открыть корзину</a></dialog>
+  <p class="sr-only" id="cart-status" aria-live="polite"></p>
+  <p class="sr-only" id="product-detail-status" aria-live="polite"></p>
+  <script src="script.js"></script>
+</body>
+</html>

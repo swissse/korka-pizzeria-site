@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Как заказать доставку или самовывоз «Корки» в Вологде.">
+  <title>Контакты — Корка</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=20261209-responsive">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="Корка — на главную"><span class="brand-mark" aria-hidden="true">К</span><span class="brand-name">корка</span></a>
+      <a class="city-link" href="delivery.html#order" aria-label="Город доставки: Вологда"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 10.1c0 5-7 11-7 11s-7-6-7-11a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.3"/></svg><span>Вологда</span></a>
+      <nav class="main-nav" aria-label="Разделы сайта"><a href="menu.html">Меню</a><a href="offers.html">Акции</a><a href="delivery.html">Доставка</a><a href="about.html">О нас</a></nav>
+      <button class="cart-button" type="button" aria-haspopup="dialog" aria-controls="cart-dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2 11.2a2 2 0 0 0 2 1.7h8.4a2 2 0 0 0 1.9-1.5L21 8H6"/><circle cx="9.5" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg><span class="cart-label">Корзина</span><span class="cart-count" aria-label="Товаров в корзине">0</span><span class="cart-total">0 ₽</span></button>
+    </div>
+  </header>
+
+  <main id="top" class="page-shell subpage">
+    <nav class="breadcrumbs" aria-label="Хлебные крошки"><a href="index.html">Главная</a><span aria-hidden="true">/</span><span aria-current="page">Контакты</span></nav>
+    <header class="subpage-intro contacts-intro">
+      <div><p class="subpage-kicker">Пиццерия в Вологде</p><h1>Давай выберем,<br>где встретиться</h1><p class="subpage-lede">Укажи адрес доставки или выбери самовывоз — доступные варианты появятся перед заказом.</p><a class="primary-button" href="delivery.html#order">Выбрать способ <span aria-hidden="true">→</span></a></div>
+      <div class="subpage-art contacts-art" role="img" aria-label="Коробка с пиццей для заказа"><span class="subpage-art-note">Вологда</span></div>
+    </header>
+
+    <section class="contact-grid" aria-label="Информация о пиццерии">
+      <article class="contact-card contact-city"><span class="contact-icon" aria-hidden="true">⌖</span><p class="subpage-kicker">Город</p><h2>Вологда</h2><p>Проверим, доступна ли доставка по твоему адресу.</p><a class="secondary-link" href="delivery.html#order">Указать адрес <span aria-hidden="true">→</span></a></article>
+      <article class="contact-card contact-delivery"><span class="contact-icon" aria-hidden="true">↗</span><p class="subpage-kicker">Доставка</p><h2>До твоей двери</h2><p>Введи адрес, чтобы увидеть время и доступность заказа.</p><a class="secondary-link" href="delivery.html#order">Условия доставки <span aria-hidden="true">→</span></a></article>
+      <article class="contact-card contact-pickup"><span class="contact-icon" aria-hidden="true">＋</span><p class="subpage-kicker">Самовывоз</p><h2>Забрать по пути</h2><p>Выбери самовывоз — покажем доступную точку после адреса.</p><a class="secondary-link" href="delivery.html#order">Выбрать самовывоз <span aria-hidden="true">→</span></a></article>
+    </section>
+
+    <p class="contact-data-note">Точный адрес точки и телефон добавим, когда эти данные будут определены.</p>
+  </main>
+
+  <footer class="site-footer"><a class="brand" href="index.html" aria-label="Корка — на главную"><span class="brand-mark" aria-hidden="true">К</span><span class="brand-name">корка</span></a><span>Пиццерия в Вологде</span><nav aria-label="Ссылки в подвале"><a href="menu.html">Меню</a><a href="offers.html">Акции</a><a href="delivery.html">Доставка</a><a href="about.html">О нас</a><a href="contacts.html" aria-current="page">Контакты</a></nav></footer>
+
+  <dialog class="cart-dialog" id="cart-dialog" aria-labelledby="cart-title"><div class="dialog-header"><h2 id="cart-title">Корзина</h2><button class="dialog-close" type="button" aria-label="Закрыть корзину">×</button></div><p class="cart-empty">Пока пусто. Добавь пиццу из меню.</p><ul class="cart-items" aria-live="polite"></ul><div class="dialog-footer"><span>Итого</span><strong class="dialog-total">0 ₽</strong></div><a class="primary-button cart-continue" href="cart.html">Открыть корзину</a></dialog>
+  <p class="sr-only" id="cart-status" aria-live="polite"></p>
+  <script src="script.js"></script>
+</body>
+</html>
