@@ -10,15 +10,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261209-responsive">
+  <link rel="stylesheet" href="styles.css?v=20261210-match">
 </head>
 <body>
-  <header class="site-header"><div class="header-inner">
-    <a class="brand" href="index.html" aria-label="Корка — на главную"><span class="brand-mark" aria-hidden="true">К</span><span class="brand-name">корка</span></a>
-    <a class="city-link" href="delivery.html#order" aria-label="Город доставки: Вологда"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 10.1c0 5-7 11-7 11s-7-6-7-11a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.3"/></svg><span>Вологда</span></a>
-    <nav class="main-nav" aria-label="Разделы сайта"><a href="menu.html">Меню</a><a href="offers.html">Акции</a><a href="delivery.html">Доставка</a><a href="about.html">О нас</a></nav>
-    <button class="cart-button" type="button" aria-haspopup="dialog" aria-controls="cart-dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2 11.2a2 2 0 0 0 2 1.7h8.4a2 2 0 0 0 1.9-1.5L21 8H6"/><circle cx="9.5" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg><span class="cart-label">Корзина</span><span class="cart-count" aria-label="Товаров в корзине">0</span><span class="cart-total">0 ₽</span></button>
-  </div></header>
+  <header class="site-header design-header checkout-header"><div class="design-header-inner"><div class="design-top-links"><a href="delivery.html">Доставка</a><a href="offers.html">Акции</a><a href="about.html">О нас</a></div><a class="brand" href="index.html" aria-label="Корка — на главную"><span class="brand-mark" aria-hidden="true">К</span><span class="brand-name">КОРКА</span></a><div class="design-city"><strong>Вологда</strong></div><div class="theme-switch" role="group" aria-label="Тема оформления"><span>Тема</span><button type="button" data-theme="light" aria-pressed="true">Светлая</button><button type="button" data-theme="dark" aria-pressed="false">Тёмная</button></div><div class="checkout-breadcrumb"><a href="cart.html">Корзина</a><span>/</span><span>Оформление заказа</span></div></div></header>
 
   <main class="page-shell subpage checkout-page">
     <nav class="breadcrumbs" aria-label="Хлебные крошки"><a href="index.html">Главная</a><span aria-hidden="true">/</span><a href="cart.html">Корзина</a><span aria-hidden="true">/</span><span aria-current="page">Оформление</span></nav>
@@ -29,23 +24,25 @@
     <div id="checkout-content" class="checkout-layout" hidden>
       <form class="checkout-form" id="checkout-form">
         <section class="checkout-section" aria-labelledby="customer-title">
-          <div class="checkout-section-heading"><div><h2 id="customer-title">Кто получит заказ?</h2><p>Нужны, чтобы подтвердить и передать заказ</p></div></div>
+          <div class="checkout-section-heading"><div><h2 id="customer-title">Контакты</h2><p>Нужны, чтобы подтвердить и передать заказ</p></div></div>
           <div class="checkout-fields customer-fields">
-            <label class="form-field"><span>Имя <b aria-hidden="true">*</b></span><input name="customer-name" type="text" autocomplete="name" required maxlength="80" placeholder="Например, Саша"></label>
+            <label class="form-field"><span>Имя <b aria-hidden="true">*</b></span><input name="customer-name" type="text" autocomplete="name" required maxlength="80" placeholder="Как к вам обращаться"></label>
             <label class="form-field"><span>Телефон <b aria-hidden="true">*</b></span><input name="customer-phone" type="tel" autocomplete="tel" inputmode="tel" required minlength="10" maxlength="24" placeholder="+7 (___) ___-__-__"></label>
           </div>
         </section>
 
         <section class="checkout-section" aria-labelledby="receive-title">
-          <div class="checkout-section-heading"><div><h2 id="receive-title">Как передать заказ?</h2><p>Выбери доставку или укажи точку самовывоза</p></div></div>
+          <div class="checkout-section-heading"><div><h2 id="receive-title">Получение заказа</h2><p>Выбери доставку или укажи точку самовывоза</p></div></div>
           <fieldset class="receive-options"><legend class="sr-only">Способ получения заказа</legend>
             <label class="receive-option is-selected"><input type="radio" name="receive-method" value="delivery" checked><span class="receive-radio" aria-hidden="true"></span><span><strong>Доставка</strong><small>К указанному адресу</small></span></label>
             <label class="receive-option"><input type="radio" name="receive-method" value="pickup"><span class="receive-radio" aria-hidden="true"></span><span><strong>Самовывоз</strong><small>Укажи удобную точку</small></span></label>
           </fieldset>
           <div class="checkout-fields address-fields" id="delivery-details">
             <label class="form-field field-wide"><span>Адрес доставки <b aria-hidden="true">*</b></span><input id="checkout-address" name="delivery-address" type="text" autocomplete="street-address" required maxlength="180" placeholder="Улица, дом"></label>
-            <label class="form-field"><span>Квартира</span><input name="apartment" type="text" autocomplete="address-line2" maxlength="20" placeholder="Необязательно"></label>
-            <label class="form-field"><span>Подъезд и этаж</span><input name="entrance-floor" type="text" maxlength="40" placeholder="Необязательно"></label>
+            <label class="form-field"><span>Квартира</span><input name="apartment" type="text" autocomplete="address-line2" maxlength="20" placeholder="Квартира"></label>
+            <label class="form-field"><span>Подъезд</span><input name="entrance" type="text" maxlength="20" placeholder="Подъезд"></label>
+            <label class="form-field"><span>Этаж</span><input name="floor" type="text" maxlength="20" placeholder="Этаж"></label>
+            <label class="form-field field-wide form-comment"><span>Комментарий курьеру</span><input name="order-comment" type="text" maxlength="300" placeholder="Необязательно"></label>
           </div>
           <div class="checkout-fields address-fields" id="pickup-details" hidden>
             <label class="form-field field-wide"><span>Точка самовывоза <b aria-hidden="true">*</b></span><input id="checkout-pickup" name="pickup-point" type="text" maxlength="180" disabled placeholder="Укажи адрес выбранной точки"></label>
@@ -54,42 +51,35 @@
         </section>
 
         <section class="checkout-section" aria-labelledby="payment-title">
-          <div class="checkout-section-heading"><div><h2 id="payment-title">Оплата при получении</h2><p>Данные банковской карты здесь не запрашиваем</p></div></div>
+          <div class="checkout-section-heading"><div><h2 id="payment-title">Оплата</h2><p>Данные банковской карты здесь не запрашиваем</p></div></div>
           <fieldset class="payment-options"><legend class="sr-only">Способ оплаты</legend>
-            <label><input type="radio" name="payment-method" value="card" checked><span>Картой при получении</span></label>
+            <label><input type="radio" name="payment-method" value="card" checked><span>Картой</span></label>
             <label><input type="radio" name="payment-method" value="cash"><span>Наличными</span></label>
           </fieldset>
-          <label class="form-field form-comment"><span>Комментарий к заказу</span><textarea name="order-comment" rows="3" maxlength="300" placeholder="Например, позвонить у подъезда — необязательно"></textarea></label>
         </section>
 
-        <section class="consent-panel" aria-labelledby="consent-check-title">
-          <div><h2 id="consent-check-title">Отдельное согласие на обработку данных</h2>
-            <label class="consent-checkbox"><input type="checkbox" name="personal-data-consent" required><span>Даю отдельное согласие на обработку персональных данных для оформления и доставки этого заказа.</span></label>
-            <a href="personal-data-consent.html" target="_blank" rel="noopener">Прочитать текст согласия ↗</a>
-          </div>
-        </section>
-        <p class="privacy-short-note">Согласие отделено от формы заказа. Данные не используются для рекламных рассылок. <a href="privacy.html">Политика обработки данных</a>.</p>
-        <p class="legal-template-warning"><strong>Макетный шаблон:</strong> до публикации нужно указать действующее наименование и адрес оператора, сроки хранения и контакты для отзыва согласия в документах.</p>
-        <button id="checkout-submit" class="primary-button checkout-submit" type="submit" disabled>Подтвердить заказ <span aria-hidden="true">→</span></button>
-        <p id="checkout-status" class="checkout-status" role="status" tabindex="-1" hidden></p>
         <p class="checkout-demo-note">Это демонстрационный экран. Заказ не будет отправлен, а введённые данные не сохраняются.</p>
       </form>
 
+      <div class="checkout-side">
       <aside class="checkout-summary" aria-labelledby="checkout-summary-title">
-        <h2 id="checkout-summary-title">Твой заказ <span data-cart-count>0 товаров</span></h2>
+        <h2 id="checkout-summary-title">Ваш заказ</h2>
         <ul class="checkout-items" id="checkout-items" aria-live="polite"></ul>
         <div class="summary-line"><span>Товары</span><strong data-cart-subtotal>0 ₽</strong></div>
         <div class="summary-line summary-delivery"><span>Доставка</span><span>Уточним по адресу</span></div>
         <div class="summary-total"><span>Итого за товары</span><strong data-cart-subtotal>0 ₽</strong></div>
-        <p>Стоимость доставки уточняется после проверки адреса. Оплата — при получении.</p>
-        <a class="secondary-link" href="cart.html">Изменить состав корзины <span aria-hidden="true">→</span></a>
+        <p class="checkout-delivery-note">Стоимость доставки уточним по адресу.</p>
+        <label class="consent-checkbox"><input type="checkbox" name="personal-data-consent" form="checkout-form" required><span>Согласен на обработку персональных данных для оформления заказа</span></label>
+        <div class="checkout-legal-links"><a href="personal-data-consent.html">Читать согласие</a><a href="privacy.html">Политика данных</a></div>
       </aside>
+      <button id="checkout-submit" class="primary-button checkout-submit" type="submit" form="checkout-form" disabled>Оформить заказ</button>
+      </div>
     </div>
   </main>
 
-  <footer class="site-footer"><a class="brand" href="index.html" aria-label="Корка — на главную"><span class="brand-mark" aria-hidden="true">К</span><span class="brand-name">корка</span></a><span>Пиццерия в Вологде</span><nav aria-label="Ссылки в подвале"><a href="menu.html">Меню</a><a href="offers.html">Акции</a><a href="delivery.html">Доставка</a><a href="about.html">О нас</a><a href="contacts.html">Контакты</a><a href="privacy.html">Персональные данные</a></nav></footer>
+  <footer class="site-footer design-footer"><a class="footer-brand" href="index.html">КОРКА</a><nav aria-label="Ссылки"><a href="menu.html">Меню</a><a href="delivery.html">Доставка</a><a href="contacts.html">Контакты</a></nav><span>Вологда</span></footer>
   <dialog class="cart-dialog" id="cart-dialog" aria-labelledby="dialog-cart-title"><div class="dialog-header"><h2 id="dialog-cart-title">Корзина</h2><button class="dialog-close" type="button" aria-label="Закрыть корзину">×</button></div><p class="cart-empty">Пока пусто. Добавь пиццу из меню.</p><ul class="cart-items" aria-live="polite"></ul><div class="dialog-footer"><span>Итого за товары</span><strong class="dialog-total">0 ₽</strong></div><a class="primary-button cart-continue" href="cart.html">Открыть корзину</a></dialog>
   <p class="sr-only" id="cart-status" aria-live="polite"></p>
-  <script src="script.js"></script>
+  <script src="script.js?v=20261210-match"></script>
 </body>
 </html>

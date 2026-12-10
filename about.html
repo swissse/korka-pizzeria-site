@@ -10,46 +10,20 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261209-responsive">
+  <link rel="stylesheet" href="styles.css?v=20261210-match">
 </head>
 <body>
-  <header class="site-header">
-    <div class="header-inner">
-      <a class="brand" href="index.html" aria-label="Корка — на главную"><span class="brand-mark" aria-hidden="true">К</span><span class="brand-name">корка</span></a>
-      <a class="city-link" href="delivery.html#order" aria-label="Город доставки: Вологда"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 10.1c0 5-7 11-7 11s-7-6-7-11a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.3"/></svg><span>Вологда</span></a>
-      <nav class="main-nav" aria-label="Разделы сайта"><a href="menu.html">Меню</a><a href="offers.html">Акции</a><a href="delivery.html">Доставка</a><a href="about.html" aria-current="page">О нас</a></nav>
-      <button class="cart-button" type="button" aria-haspopup="dialog" aria-controls="cart-dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2 11.2a2 2 0 0 0 2 1.7h8.4a2 2 0 0 0 1.9-1.5L21 8H6"/><circle cx="9.5" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg><span class="cart-label">Корзина</span><span class="cart-count" aria-label="Товаров в корзине">0</span><span class="cart-total">0 ₽</span></button>
-    </div>
-  </header>
+  <header class="site-header design-header"><div class="design-header-inner"><div class="design-top-links"><a href="delivery.html">Доставка</a><a href="offers.html">Акции</a><a href="about.html">О нас</a></div><a class="brand" href="index.html" aria-label="Корка — на главную"><span class="brand-mark" aria-hidden="true">К</span><span class="brand-name">КОРКА</span></a><div class="design-location"><strong>Пицца в Вологде</strong><a href="delivery.html">Выбрать адрес</a></div><div class="design-city"><strong>Вологда</strong></div><div class="theme-switch" role="group" aria-label="Тема оформления"><span>Тема</span><button type="button" data-theme="light" aria-pressed="true">Светлая</button><button type="button" data-theme="dark" aria-pressed="false">Тёмная</button></div><a class="design-cart-link" href="cart.html">Корзина<span class="cart-count">0</span></a><button class="cart-button js-cart-trigger" type="button" hidden aria-hidden="true" tabindex="-1">Корзина</button><nav class="design-categories" aria-label="Категории меню"><a href="menu.html#pizzas" class="">Пиццы</a><a href="menu.html#combos" class="">Комбо</a><a href="menu.html#snacks" class="">Закуски</a><a href="menu.html#drinks" class="">Напитки</a><a href="menu.html#desserts" class="">Десерты</a><a href="menu.html#sauces" class="">Соусы</a></nav></div></header>
 
-  <main id="top" class="page-shell subpage">
-    <nav class="breadcrumbs" aria-label="Хлебные крошки"><a href="index.html">Главная</a><span aria-hidden="true">/</span><span aria-current="page">О нас</span></nav>
-    <header class="subpage-intro about-intro">
-      <div><p class="subpage-kicker">Пиццерия в Вологде</p><h1>Пицца — повод<br>собраться вместе</h1><p class="subpage-lede">Мы верим в простые вещи: хорошее тесто, щедрую начинку и длинные разговоры за общим столом.</p><a class="primary-button" href="menu.html">Выбрать пиццу <span aria-hidden="true">→</span></a></div>
-      <div class="subpage-art about-art" role="img" aria-label="Пицца на столе для друзей"><span class="subpage-art-note">Корка · Вологда</span></div>
-    </header>
-
-    <section class="about-story" aria-labelledby="about-story-title">
-      <div class="about-story-image" role="img" aria-label="Пиццайоло готовит тесто вручную"></div>
-      <div class="about-story-copy"><p class="subpage-kicker">Наш подход</p><h2 id="about-story-title">Не торопим тесто. Не усложняем вкус.</h2><p>Оставляем тесто созревать, растягиваем его руками и печём пиццу после заказа. Так появляется та самая хрустящая корочка, ради которой хочется собраться снова.</p><div class="about-story-stat"><strong>48 часов</strong><span>ферментации теста</span></div><a class="secondary-link" href="menu.html">Попробовать меню <span aria-hidden="true">→</span></a></div>
-    </section>
-
-    <section class="values-section" aria-labelledby="values-title">
-      <div class="section-heading"><div><h2 id="values-title">Что для нас важно</h2><p>Три простых принципа в каждой пицце</p></div></div>
-      <div class="values-grid">
-        <article class="value-card"><span class="value-number">01</span><h3>Тесто с характером</h3><p>Даем тесту время и работаем с ним вручную.</p></article>
-        <article class="value-card"><span class="value-number">02</span><h3>Понятные продукты</h3><p>Сочетаем ингредиенты так, чтобы каждый вкус был на своём месте.</p></article>
-        <article class="value-card"><span class="value-number">03</span><h3>Свежая из печи</h3><p>Ставим пиццу в печь после того, как ты оформил заказ.</p></article>
-      </div>
-    </section>
-
-    <section class="about-end"><div><p class="subpage-kicker">Теперь очередь за тобой</p><h2>Соберём что-нибудь вкусное?</h2></div><a class="primary-button" href="menu.html">Открыть меню <span aria-hidden="true">→</span></a></section>
+  <main id="top" class="page-shell design-page about-design-page">
+    <h1>О Корке</h1>
+    <section class="about-design-grid"><div class="about-design-image" role="img" aria-label="Пиццы на столе"></div><article class="design-info-card about-design-copy"><h2>Наше тесто</h2><p>Тесто созревает 48 часов в холодильнике.<br>Пиццу печём после заказа.</p><hr><h3>Доставка и самовывоз в Вологде</h3><a class="primary-button" href="menu.html">Смотреть меню</a></article></section>
   </main>
 
-  <footer class="site-footer"><a class="brand" href="index.html" aria-label="Корка — на главную"><span class="brand-mark" aria-hidden="true">К</span><span class="brand-name">корка</span></a><span>Пиццерия в Вологде</span><nav aria-label="Ссылки в подвале"><a href="menu.html">Меню</a><a href="offers.html">Акции</a><a href="delivery.html">Доставка</a><a href="about.html">О нас</a><a href="contacts.html">Контакты</a></nav></footer>
+  <footer class="site-footer design-footer"><a class="footer-brand" href="index.html">КОРКА</a><nav aria-label="Ссылки"><a href="menu.html">Меню</a><a href="delivery.html">Доставка</a><a href="contacts.html">Контакты</a></nav><span>Вологда</span></footer>
 
   <dialog class="cart-dialog" id="cart-dialog" aria-labelledby="cart-title"><div class="dialog-header"><h2 id="cart-title">Корзина</h2><button class="dialog-close" type="button" aria-label="Закрыть корзину">×</button></div><p class="cart-empty">Пока пусто. Добавь пиццу из меню.</p><ul class="cart-items" aria-live="polite"></ul><div class="dialog-footer"><span>Итого</span><strong class="dialog-total">0 ₽</strong></div><a class="primary-button cart-continue" href="cart.html">Открыть корзину</a></dialog>
   <p class="sr-only" id="cart-status" aria-live="polite"></p>
-  <script src="script.js"></script>
+  <script src="script.js?v=20261210-match"></script>
 </body>
 </html>

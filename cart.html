@@ -10,45 +10,24 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261209-responsive">
+  <link rel="stylesheet" href="styles.css?v=20261210-match">
 </head>
 <body class="cart-site">
-  <header class="site-header"><div class="header-inner">
-    <a class="brand" href="index.html" aria-label="Корка — на главную"><span class="brand-mark" aria-hidden="true">К</span><span class="brand-name">корка</span></a>
-    <a class="city-link" href="delivery.html#order" aria-label="Город доставки: Вологда"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 10.1c0 5-7 11-7 11s-7-6-7-11a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.3"/></svg><span>Вологда</span></a>
-    <nav class="main-nav" aria-label="Разделы сайта"><a href="menu.html">Меню</a><a href="offers.html">Акции</a><a href="delivery.html">Доставка</a><a href="about.html">О нас</a></nav>
-    <button class="cart-button" type="button" aria-haspopup="dialog" aria-controls="cart-dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2 11.2a2 2 0 0 0 2 1.7h8.4a2 2 0 0 0 1.9-1.5L21 8H6"/><circle cx="9.5" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg><span class="cart-label">Корзина</span><span class="cart-count" aria-label="Товаров в корзине">0</span><span class="cart-total">0 ₽</span></button>
-  </div></header>
+  <header class="site-header design-header"><div class="design-header-inner"><div class="design-top-links"><a href="delivery.html">Доставка</a><a href="offers.html">Акции</a><a href="about.html">О нас</a></div><a class="brand" href="index.html" aria-label="Корка — на главную"><span class="brand-mark" aria-hidden="true">К</span><span class="brand-name">КОРКА</span></a><div class="design-location"><strong>Пицца в Вологде</strong><a href="delivery.html">Выбрать адрес</a></div><div class="design-city"><strong>Вологда</strong></div><div class="theme-switch" role="group" aria-label="Тема оформления"><span>Тема</span><button type="button" data-theme="light" aria-pressed="true">Светлая</button><button type="button" data-theme="dark" aria-pressed="false">Тёмная</button></div><a class="design-cart-link" href="cart.html">Корзина<span class="cart-count">0</span></a><button class="cart-button js-cart-trigger" type="button" hidden aria-hidden="true" tabindex="-1">Корзина</button><nav class="design-categories" aria-label="Категории меню"><a href="menu.html#pizzas" class="">Пиццы</a><a href="menu.html#combos" class="">Комбо</a><a href="menu.html#snacks" class="">Закуски</a><a href="menu.html#drinks" class="">Напитки</a><a href="menu.html#desserts" class="">Десерты</a><a href="menu.html#sauces" class="">Соусы</a></nav></div></header>
 
-  <main class="page-shell subpage cart-page">
-    <nav class="breadcrumbs" aria-label="Хлебные крошки"><a href="index.html">Главная</a><span aria-hidden="true">/</span><span aria-current="page">Корзина</span></nav>
-    <header class="cart-page-heading"><div><p class="subpage-kicker">ПЕРЕД ОФОРМЛЕНИЕМ</p><h1>Товары в заказе</h1><p>Проверь количество и состав заказа.</p></div><button class="cart-clear" id="cart-clear" type="button" aria-label="Очистить корзину" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3m3 0-.8 13H6.8L6 7m4 3v7m4-7v7"/></svg><span>Очистить корзину</span></button></header>
-
-    <section id="cart-screen-empty" class="cart-screen-empty" hidden aria-labelledby="cart-empty-title">
-      <span class="empty-cart-icon" aria-hidden="true">＋</span><h2 id="cart-empty-title">Пока здесь пусто</h2><p>Выбери пиццу, комбо или что-нибудь к столу — мы сохраним заказ в этой корзине.</p><a class="primary-button" href="menu.html">Открыть меню <span aria-hidden="true">→</span></a>
-    </section>
-
+  <main class="page-shell design-cart-page">
+    <header class="cart-page-heading"><h1>Корзина</h1><button class="cart-clear" id="cart-clear" type="button" aria-label="Очистить корзину" disabled>Очистить корзину <span aria-hidden="true">♲</span></button></header>
+    <section id="cart-screen-empty" class="cart-screen-empty" hidden aria-labelledby="cart-empty-title"><h2 id="cart-empty-title">Корзина пуста</h2><p>Добавьте пиццу или комбо из меню.</p><a class="primary-button" href="menu.html">Перейти в меню</a></section>
     <div id="cart-screen-content" class="cart-layout" hidden>
-      <section class="cart-products-panel" aria-labelledby="cart-products-title">
-        <div class="panel-heading"><div><h2 id="cart-products-title">Позиции</h2><span data-cart-count>0 товаров</span></div><a href="menu.html">＋ Добавить ещё</a></div>
-        <ul id="cart-page-items" class="cart-page-items" aria-live="polite"></ul>
-        <div class="cart-bottom-note"><span class="cart-bottom-note-icon" aria-hidden="true">✦</span><p>Пиццу начнём готовить после оформления. Приборы положим по запросу.</p></div>
-      </section>
-      <aside class="cart-summary" aria-labelledby="cart-summary-title">
-        <h2 id="cart-summary-title">Ваш заказ</h2>
-        <div class="summary-line"><span>Товары <small data-cart-count>0 товаров</small></span><strong data-cart-subtotal>0 ₽</strong></div>
-        <div class="summary-line summary-delivery"><span>Доставка</span><span>Рассчитаем по адресу</span></div>
-        <div class="summary-total"><span>К оплате за товары</span><strong data-cart-subtotal>0 ₽</strong></div>
-        <p>Доставку добавим после выбора адреса. Оплата — при получении.</p>
-        <a class="primary-button checkout-link" href="checkout.html">Оформить заказ <span aria-hidden="true">→</span></a>
-        <span class="secure-note"><span aria-hidden="true">✓</span> На этом шаге оплата не нужна</span>
-      </aside>
+      <section class="cart-products-panel" aria-label="Товары в заказе"><ul id="cart-page-items" class="cart-page-items" aria-live="polite"></ul></section>
+      <aside class="cart-summary" aria-label="Итог заказа"><div class="summary-line"><span>Товары</span><strong data-cart-subtotal>0 ₽</strong></div><div class="summary-line summary-delivery"><span>Доставка</span><span>По адресу</span></div><div class="summary-total"><span>Итого</span><strong data-cart-subtotal>0 ₽</strong></div><p class="cart-summary-count">Товаров в заказе: <span data-cart-count>0 товаров</span></p><a class="primary-button checkout-link" href="checkout.html">Перейти к оформлению</a></aside>
     </div>
+    <section class="cart-upsell"><h2>Добавить к заказу <span>Ещё 340 ₽ до бесплатной доставки</span></h2><a href="product.html?item=wings"><span class="cart-upsell-image snack-one"></span><strong>Куриные крылышки</strong><span>390 ₽</span></a></section>
   </main>
 
-  <footer class="site-footer"><a class="brand" href="index.html" aria-label="Корка — на главную"><span class="brand-mark" aria-hidden="true">К</span><span class="brand-name">корка</span></a><span>Пиццерия в Вологде</span><nav aria-label="Ссылки в подвале"><a href="menu.html">Меню</a><a href="offers.html">Акции</a><a href="delivery.html">Доставка</a><a href="about.html">О нас</a><a href="contacts.html">Контакты</a><a href="privacy.html">Персональные данные</a></nav></footer>
+  <footer class="site-footer design-footer"><a class="footer-brand" href="index.html">КОРКА</a><nav aria-label="Ссылки"><a href="menu.html">Меню</a><a href="delivery.html">Доставка</a><a href="contacts.html">Контакты</a></nav><span>Вологда</span></footer>
   <dialog class="cart-dialog" id="cart-dialog" aria-labelledby="dialog-cart-title"><div class="dialog-header"><h2 id="dialog-cart-title">Корзина</h2><button class="dialog-close" type="button" aria-label="Закрыть корзину">×</button></div><p class="cart-empty">Пока пусто. Добавь пиццу из меню.</p><ul class="cart-items" aria-live="polite"></ul><div class="dialog-footer"><span>Итого за товары</span><strong class="dialog-total">0 ₽</strong></div><a class="primary-button cart-continue" href="cart.html">Открыть корзину</a></dialog>
   <p class="sr-only" id="cart-status" aria-live="polite"></p>
-  <script src="script.js"></script>
+  <script src="script.js?v=20261210-match"></script>
 </body>
 </html>

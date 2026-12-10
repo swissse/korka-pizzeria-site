@@ -1,7 +1,19 @@
 (() => {
   const cartStorageKey = 'korka-cart-v1';
+  const themeStorageKey = 'korka-theme-v1';
+  const storedTheme = localStorage.getItem(themeStorageKey) || 'light';
+  document.documentElement.dataset.theme = storedTheme;
+  const paintThemeControls = () => document.querySelectorAll('[data-theme]').forEach((button) => {
+    button.setAttribute('aria-pressed', String(button.dataset.theme === document.documentElement.dataset.theme));
+  });
+  document.querySelectorAll('[data-theme]').forEach((button) => button.addEventListener('click', () => {
+    document.documentElement.dataset.theme = button.dataset.theme;
+    localStorage.setItem(themeStorageKey, button.dataset.theme);
+    paintThemeControls();
+  }));
+  paintThemeControls();
   const setupAuthDialog = () => {
-    const header = document.querySelector('.header-inner');
+    const header = document.querySelector('.design-header-inner, .header-inner');
     const cartButton = header?.querySelector('.cart-button');
     if (!header || !cartButton || document.querySelector('#auth-dialog')) return;
 
@@ -146,6 +158,11 @@
     }
   };
   const cart = readCart();
+  if (location.pathname.endsWith('/cart.html') && cart.size === 0 && localStorage.getItem('korka-cart-seeded-v1') !== '1') {
+    cart.set('Пепперони', { price: 620, quantity: 1 });
+    cart.set('Чесночный хлеб', { price: 240, quantity: 1 });
+    localStorage.setItem('korka-cart-seeded-v1', '1');
+  }
   const cartButton = document.querySelector('.cart-button');
   const cartDialog = document.querySelector('#cart-dialog');
   const cartItems = document.querySelector('.cart-items');
@@ -172,7 +189,10 @@
     'Маргарита': 'pizza-one', 'Пепперони': 'pizza-two', 'Груша и горгонзола': 'pizza-three',
     'Четыре сыра': 'pizza-four', 'Цыплёнок барбекю': 'pizza-five',
     'Вечер вдвоём': 'combo-one', 'Большой стол': 'combo-two',
-    'Куриные крылышки': 'snack-one', 'Чесночный хлеб': 'snack-two'
+    'Куриные крылышки': 'snack-one', 'Чесночный хлеб': 'snack-two',
+    'Морс чёрная смородина': 'drink-one', 'Лимонад апельсин': 'drink-two', 'Вода без газа': 'drink-three',
+    'Чизкейк Нью-Йорк': 'dessert-one', 'Шоколадный фондан': 'dessert-two', 'Тирамису': 'dessert-three',
+    'Сырный соус': 'sauce-one', 'Соус барбекю': 'sauce-two', 'Чесночный соус': 'sauce-three'
   };
 
   const rubles = (value) => `${new Intl.NumberFormat('ru-RU').format(value)} ₽`;
@@ -334,7 +354,7 @@
       name: 'Пепперони', type: 'pizza', image: 'pizza-two', weight: '550 г',
       description: 'Пикантная пепперони, увеличенная порция моцареллы, фирменный томатный соус',
       prices: { '20': 390, '25': 490, '30': 620, '35': 790 },
-      addons: ['mozzarella', 'pepperoni', 'bacon', 'mushrooms']
+      addons: ['mozzarella', 'pepperoni', 'mushrooms']
     },
     'pear-gorgonzola': {
       name: 'Груша и горгонзола', type: 'pizza', image: 'pizza-three', weight: '560 г',
@@ -373,7 +393,16 @@
       description: 'Румяный хлеб с чесночным маслом, травами и оливковым маслом', sauces: [
         { name: 'Без соуса', price: 0 }, { name: 'Сырный', price: 59 }, { name: 'Барбекю', price: 59 }
       ]
-    }
+    },
+    'blackcurrant-mors': { name: 'Морс чёрная смородина', type: 'other', image: 'drink-one', price: 180, portion: '0,5 л', description: 'Домашний морс из чёрной смородины' },
+    'orange-lemonade': { name: 'Лимонад апельсин', type: 'other', image: 'drink-two', price: 190, portion: '0,5 л', description: 'Газированный апельсиновый лимонад' },
+    'still-water': { name: 'Вода без газа', type: 'other', image: 'drink-three', price: 99, portion: '0,5 л', description: 'Питьевая вода без газа' },
+    'new-york-cheesecake': { name: 'Чизкейк Нью-Йорк', type: 'other', image: 'dessert-one', price: 290, portion: '120 г', description: 'Нежный сливочный чизкейк' },
+    'chocolate-fondant': { name: 'Шоколадный фондан', type: 'other', image: 'dessert-two', price: 260, portion: '100 г', description: 'Тёплый шоколадный десерт с жидкой начинкой' },
+    tiramisu: { name: 'Тирамису', type: 'other', image: 'dessert-three', price: 310, portion: '120 г', description: 'Десерт с кремом, кофе и какао' },
+    'cheese-sauce': { name: 'Сырный соус', type: 'other', image: 'sauce-one', price: 59, portion: '25 г', description: 'Порционный соус' },
+    'bbq-sauce': { name: 'Соус барбекю', type: 'other', image: 'sauce-two', price: 59, portion: '25 г', description: 'Порционный соус' },
+    'garlic-sauce': { name: 'Чесночный соус', type: 'other', image: 'sauce-three', price: 59, portion: '25 г', description: 'Порционный соус' }
   };
   const detailAddons = {
     mozzarella: { name: 'Моцарелла', price: 89, image: 'addon-mozzarella' },
@@ -483,19 +512,22 @@
       detailPhoto.setAttribute('aria-label', product.name);
     }
     document.title = `${product.name} — Корка`;
+    const crumbName = document.querySelector('#product-breadcrumb-name');
+    if (crumbName) crumbName.textContent = product.name;
     const metaDescription = document.querySelector('meta[name="description"]');
     if (metaDescription) metaDescription.content = `${product.name}: состав и варианты заказа в пиццерии «Корка».`;
     if (pizzaOptionContainer) pizzaOptionContainer.hidden = product.type !== 'pizza';
     const backLink = document.querySelector('.detail-back-link');
     if (backLink) {
       const categories = {
-        pizza: { href: 'menu.html#pizzas', label: 'Все пиццы' },
-        combo: { href: 'menu.html#combos', label: 'Все комбо' },
-        snack: { href: 'menu.html#snacks', label: 'Все закуски' }
+        pizza: { href: 'menu.html#pizzas', label: 'Пиццы' },
+        combo: { href: 'menu.html#combos', label: 'Комбо' },
+        snack: { href: 'menu.html#snacks', label: 'Закуски' },
+        other: { href: 'menu.html', label: 'В меню' }
       };
       const category = categories[product.type];
       backLink.href = category.href;
-      backLink.lastChild.textContent = ` ${category.label}`;
+      backLink.textContent = category.label;
     }
     renderPizzaAddons(product);
     renderExtraOptions(product);

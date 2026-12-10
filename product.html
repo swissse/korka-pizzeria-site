@@ -10,18 +10,13 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261209-responsive">
+  <link rel="stylesheet" href="styles.css?v=20261210-match">
 </head>
 <body>
-  <header class="site-header"><div class="header-inner">
-    <a class="brand" href="index.html" aria-label="Корка — на главную"><span class="brand-mark" aria-hidden="true">К</span><span class="brand-name">корка</span></a>
-    <a class="city-link" href="delivery.html#order" aria-label="Город доставки: Вологда"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 10.1c0 5-7 11-7 11s-7-6-7-11a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.3"/></svg><span>Вологда</span></a>
-    <nav class="main-nav" aria-label="Разделы сайта"><a href="menu.html" aria-current="page">Меню</a><a href="offers.html">Акции</a><a href="delivery.html">Доставка</a><a href="about.html">О нас</a></nav>
-    <button class="cart-button" type="button" aria-haspopup="dialog" aria-controls="cart-dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2 11.2a2 2 0 0 0 2 1.7h8.4a2 2 0 0 0 1.9-1.5L21 8H6"/><circle cx="9.5" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg><span class="cart-label">Корзина</span><span class="cart-count" aria-label="Товаров в корзине">0</span><span class="cart-total">0 ₽</span></button>
-  </div></header>
+  <header class="site-header design-header"><div class="design-header-inner"><div class="design-top-links"><a href="delivery.html">Доставка</a><a href="offers.html">Акции</a><a href="about.html">О нас</a></div><a class="brand" href="index.html" aria-label="Корка — на главную"><span class="brand-mark" aria-hidden="true">К</span><span class="brand-name">КОРКА</span></a><div class="design-location"><strong>Пицца в Вологде</strong><a href="delivery.html">Выбрать адрес</a></div><div class="design-city"><strong>Вологда</strong></div><div class="theme-switch" role="group" aria-label="Тема оформления"><span>Тема</span><button type="button" data-theme="light" aria-pressed="true">Светлая</button><button type="button" data-theme="dark" aria-pressed="false">Тёмная</button></div><a class="design-cart-link" href="cart.html">Корзина<span class="cart-count">0</span></a><button class="cart-button js-cart-trigger" type="button" hidden aria-hidden="true" tabindex="-1">Корзина</button><nav class="design-categories" aria-label="Категории меню"><a href="menu.html#pizzas" class="is-active">Пиццы</a><a href="menu.html#combos" class="">Комбо</a><a href="menu.html#snacks" class="">Закуски</a><a href="menu.html#drinks" class="">Напитки</a><a href="menu.html#desserts" class="">Десерты</a><a href="menu.html#sauces" class="">Соусы</a></nav></div></header>
 
   <main class="page-shell subpage product-detail-page">
-    <a class="detail-back-link" href="menu.html#pizzas"><span aria-hidden="true">←</span> Все пиццы</a>
+    <nav class="design-breadcrumbs product-breadcrumbs" aria-label="Хлебные крошки"><a href="menu.html">Меню</a><span>/</span><a class="detail-back-link" href="menu.html#pizzas">Пиццы</a><span>/</span><span id="product-breadcrumb-name">Пепперони</span></nav>
     <div class="product-detail-layout">
       <div class="product-detail-photo" role="img" aria-label="Пицца Пепперони с пикантной колбаской и моцареллой"></div>
 
@@ -51,7 +46,7 @@
           </fieldset>
 
           <fieldset class="detail-choice-group detail-addons-group">
-            <legend>Добавить по вкусу</legend>
+            <legend>Добавить к пицце</legend>
             <div class="detail-addon-grid" id="pizza-addon-options"></div>
           </fieldset>
           </div>
@@ -64,10 +59,10 @@
     </div>
   </main>
 
-  <footer class="site-footer"><a class="brand" href="index.html" aria-label="Корка — на главную"><span class="brand-mark" aria-hidden="true">К</span><span class="brand-name">корка</span></a><span>Пиццерия в Вологде</span><nav aria-label="Ссылки в подвале"><a href="menu.html">Меню</a><a href="offers.html">Акции</a><a href="delivery.html">Доставка</a><a href="about.html">О нас</a><a href="contacts.html">Контакты</a></nav></footer>
+  <footer class="site-footer design-footer"><a class="footer-brand" href="index.html">КОРКА</a><nav aria-label="Ссылки"><a href="menu.html">Меню</a><a href="delivery.html">Доставка</a><a href="contacts.html">Контакты</a></nav><span>Вологда</span></footer>
   <dialog class="cart-dialog" id="cart-dialog" aria-labelledby="dialog-cart-title"><div class="dialog-header"><h2 id="dialog-cart-title">Корзина</h2><button class="dialog-close" type="button" aria-label="Закрыть корзину">×</button></div><p class="cart-empty">Пока пусто. Добавь пиццу из меню.</p><ul class="cart-items" aria-live="polite"></ul><div class="dialog-footer"><span>Итого за товары</span><strong class="dialog-total">0 ₽</strong></div><a class="primary-button cart-continue" href="cart.html">Открыть корзину</a></dialog>
   <p class="sr-only" id="cart-status" aria-live="polite"></p>
   <p class="sr-only" id="product-detail-status" aria-live="polite"></p>
-  <script src="script.js"></script>
+  <script src="script.js?v=20261210-match"></script>
 </body>
 </html>
